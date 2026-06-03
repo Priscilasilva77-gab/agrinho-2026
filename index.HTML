@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Magazine News | Turismo Rural & Agroturismo</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO COM MENU HAMBÚRGUER -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="#">🌿 Magazine News</a>
+      </div>
+      
+      <!-- Menu Desktop/Mobile -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Agroturismo</a></li>
+        <li><a href="#">Sustentabilidade</a></li>
+        <li><a href="#">Destinos</a></li>
+        <li><a href="#">Contato</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Alternar tema">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="menu-icon" id="menuToggle" aria-label="Abrir menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / DESTAQUE PRINCIPAL -->
+    <section class="hero container">
+      <div class="featured-card">
+        <div class="featured-image">
+          <i class="fas fa-tree"></i>
+        </div>
+        <div class="featured-content">
+          <span class="category">Destaque</span>
+          <h1>Agroturismo Ecológico: O futuro das viagens sustentáveis</h1>
+          <p class="featured-excerpt">Conheça a diferença entre turismo rural, agroturismo e o modelo ecológico que preserva a natureza e gera renda para famílias do campo.</p>
+          <div class="meta">
+            <span><i class="far fa-calendar-alt"></i> 03 de Junho, 2026</span>
+            <span><i class="far fa-clock"></i> 8 min de leitura</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEED DE NOTÍCIAS (RENDERIZAÇÃO DINÂMICA JS) -->
+    <div class="container">
+      <h2 class="section-title">📰 Últimas Notícias</h2>
+      <div id="newsFeed" class="news-grid">
+        <!-- Os cards serão injetados via JavaScript -->
+      </div>
+    </div>
+
+    <!-- SEÇÃO EXTRA COM DICAS RÁPIDAS (USANDO CONTEÚDO DO PDF) -->
+    <section class="tips-section container">
+      <div class="tips-card">
+        <h3><i class="fas fa-lightbulb"></i> Dicas para começar no Agroturismo</h3>
+        <ul>
+          <li>🔍 Busque propriedades com selo SEBRAE ou certificações orgânicas.</li>
+          <li>📱 Plataformas: <strong>Roteiros de Charme</strong>, <strong>Instagram (@agroturismobrasil)</strong> e site do SEBRAE.</li>
+          <li>📅 Melhor época: primavera e outono na região Sul (clima ameno e colheitas).</li>
+          <li>🌱 Atividades típicas: colheita, ordenha, fabricação de queijos e trilhas ecológicas.</li>
+        </ul>
+      </div>
+      <div class="destinos-card">
+        <h3><i class="fas fa-map-marked-alt"></i> Destaques no Brasil</h3>
+        <p>📍 <strong>Paraná:</strong> Morretes, Antonina, Ponta Grossa e região de Curitiba (Colombo - uva e vinho). <br>
+        📍 <strong>Região Sul:</strong> Gramado, Canela, Serra Gaúcha (colheita de uva e morango). <br>
+        📍 <strong>Minas Gerais:</strong> Circuito do café e queijo no Sul de Minas. <br>
+        📍 <strong>Chapada Diamantina (BA)</strong> e <strong>Vale Europeu (SC)</strong> com forte apelo ecológico.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 Magazine News - Conteúdo inspirado em Turismo Rural e Agroturismo Ecológico.</p>
+      <p><i class="fas fa-leaf"></i> Preservar e viajar com consciência.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
